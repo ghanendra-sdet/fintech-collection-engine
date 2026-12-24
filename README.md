@@ -8,7 +8,6 @@
 >
 > All content here is written from first-hand QA experience but uses **generic/sample data only**.
 > No client names, company names, or confidential/production information are included.
-> Dates and timelines are placeholders — update `[Timeline]` before publishing.
 >
 > 📍 **New here?** [`docs/README.md`](./docs/README.md) is a documentation map answering "what is
 > this, how does it work, who's involved, what does it depend on" — with a recommended reading
@@ -93,8 +92,6 @@ automated test coverage across the transaction lifecycle.
   regression sign-off
 - Maintained a regression checklist prioritized by financial correctness: commercials, GST,
   ledger accuracy, and settlement reconciliation
-
-**Timeline:** `[Add Duration]`
 
 ---
 

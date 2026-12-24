@@ -57,7 +57,7 @@ Breaks the audit trail: settlement and ledger totals will not reconcile, which c
 discrepancies during a compliance or financial audit.
 
 **Root Cause (if known)**
-`[Add details]` — commonly caused by an async ledger-write step not being triggered on the same
+Not confirmed yet. This is commonly caused by an async ledger-write step not being triggered on the same
 event as the settlement calculation.
 
 **Suggested Fix**
